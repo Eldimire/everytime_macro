@@ -30,4 +30,5 @@ jobs:
         env:
           EVERYTIME_ID: ${{ secrets.EVERYTIME_ID }}
           EVERYTIME_PW: ${{ secrets.EVERYTIME_PW }}
+          EVERYTIME_COOKIES: ${{ secrets.EVERYTIME_COOKIES }}
         run: python post.py
