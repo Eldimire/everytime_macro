@@ -1,0 +1,9 @@
+.env
+.cookies.json
+__pycache__/
+*.pyc
+*.pyo
+.playwright/
+.claude/
+debug_*.png
+*.html
